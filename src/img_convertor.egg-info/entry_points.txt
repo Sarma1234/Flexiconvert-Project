@@ -1,0 +1,5 @@
+[console_scripts]
+imgc = img_convertor.cli:main
+
+[gui_scripts]
+img-convertor-gui = img_convertor.gui:main
